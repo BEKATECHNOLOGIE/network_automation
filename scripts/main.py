@@ -6,6 +6,7 @@ from connexion import se_connecter
 from journalisation import configurer_logs
 from sauvegarde import horodatage, sauvegarder_config
 from bilan import creer_entree, ecrire_bilan_csv, resumer
+#le code si fonctionne correctement
 
 RACINE = Path(__file__).resolve().parent.parent
 
