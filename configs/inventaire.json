@@ -1,0 +1,36 @@
+{
+    "equipements": [
+        {
+            "nom": "R1",
+            "ip": "192.168.56.11",
+            "type": "cisco_ios",
+            "role": "Routeur du laboratoire OSPF",
+            "interfaces_ospf":{
+                "e0/1":"10.0.12.1"
+            }
+        },
+
+        {
+            "nom": "R2",
+            "ip": "192.168.56.12",
+            "type": "cisco_ios",
+            "role": "Routeur du laboratoire OSPF",
+            "interfaces_ospf":{
+                "e0/0":"10.0.12.2",
+                "e0/2":"10.0.23.1"
+
+        }
+        
+        },
+        {
+            "nom": "R3",
+            "ip": "192.168.56.13",
+            "type": "cisco_ios",
+            "role": "Routeur du laboratoire OSPF",
+            "interfaces_ospf":{
+                "e0/0":"10.0.23.2"
+        }
+        }
+        
+    ]
+}

@@ -1,0 +1,22 @@
+# Environnement virtuel Python
+env/
+venv/
+
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+
+# Données sensibles ou générées à chaque exécution
+backups/
+logs/
+rapports/
+
+# Secrets
+.env
+*.key
+*.pem
+vault_pass*
+*.vault
+
+# Éditeur
+.vscode/
