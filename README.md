@@ -15,8 +15,6 @@ Projet de soutenance, Licence 3 Systèmes et Réseaux.
 - Journal d'exécution (écran + fichier)
 - Bilan CSV : une ligne par équipement (OK ou cause de l'échec)
 
-##Topologie du laboratoire
-
 ## Topologie du laboratoire
 
 ![Topologie du laboratoire GNS3](docs/topologie.jpg)
