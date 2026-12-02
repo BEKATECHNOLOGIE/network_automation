@@ -15,6 +15,18 @@ Projet de soutenance, Licence 3 Systèmes et Réseaux.
 - Journal d'exécution (écran + fichier)
 - Bilan CSV : une ligne par équipement (OK ou cause de l'échec)
 
+##Topologie du laboratoire
+
+## Topologie du laboratoire
+
+![Topologie du laboratoire GNS3](docs/topologie.jpg)
+
+| Routeur | IP de gestion | Interfaces OSPF |
+|---|---|---|
+| R1 | 192.168.56.11 | e0/1 : 10.0.12.1 |
+| R2 | 192.168.56.12 | e0/0 : 10.0.12.2, e0/2 : 10.0.23.1 |
+| R3 | 192.168.56.13 | e0/0 : 10.0.23.2 |
+
 ## Prérequis
 
 - Linux (testé sous Ubuntu 22.04) ou Windows avec Python 3.10.12
